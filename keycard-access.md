@@ -45,7 +45,7 @@ Keycard Access เป็น Physical Control ที่มีหน้าที�
 
 ---
 
-[← หัวข้อก่อนหน้า: Antivirus](antivirus.md)
+[← หัวข้อก่อนหน้า: Antivirus](https://phonchaip-rgb.github.io/antivirus)
 
 ---
 
