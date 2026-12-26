@@ -79,6 +79,6 @@
 
 | No. | ชื่อ - นามสกุล | รหัสนักศึกษา | ลิงก์ |
 |:---:|---|:---:|:---:|
-| 01 | ณัฐนันท์ หรรษ์ทวิบุตร | 6730200499 | [Lets-Collab_499](https://piklnwza.github.io/Lets-Collab) |
+| 01 | ณัฐนันท์ หรรษ์ทวิบุตร | 6730200499 | [Lets-Collab_499](https://piklnwza.github.io/Lets-collab) |
 | 02 | พรชัย พุทธเกิด | 6730200626 | [Lets-Collab_626](https://phonchaip-rgb.github.io/Lets-collab) |
-| 03 | สหณัฐ ศิริตันหยง | 6730200740 | [Lets-Collab_740](https://kimitomx.github.io/Lets-Collab) |
+| 03 | สหณัฐ ศิริตันหยง | 6730200740 | [Lets-Collab_740](https://kimitomx.github.io/Lets-collab) |
